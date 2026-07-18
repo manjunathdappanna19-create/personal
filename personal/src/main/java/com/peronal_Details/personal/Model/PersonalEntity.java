@@ -1,7 +1,9 @@
 package com.peronal_Details.personal.Model;
 
 import jakarta.persistence.*;
+import lombok.Data;
 
+@Data
 @Entity
 @Table(name = "personal_details")
 public class PersonalEntity {
