@@ -23,5 +23,14 @@ public class PersonService {
 
     }
 
+    public PersonalEntity savePersonalDetails(PersonalEntity personalDet) {
+        if (! (personalDet.getName() == null) || (personalDet.getAge()==0) || (personalDet.getAddresss() == null)){
+            throw new IllegalArgumentException("Bad data");
+
+        }
+        return personRepo.save(personalDet);
+
+
+    }
 
 }
